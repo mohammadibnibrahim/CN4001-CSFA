@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="csfa_cream">#F7F4ED</color>
+    <color name="csfa_surface_tint">#EAF3F1</color>
+    <color name="csfa_ink">#162436</color>
+    <color name="csfa_ink_soft">#56657A</color>
+    <color name="csfa_ink_muted">#7D8A9C</color>
+    <color name="csfa_teal">#0D6E66</color>
+    <color name="csfa_teal_dark">#094F49</color>
+    <color name="csfa_teal_light">#D8F0EC</color>
+    <color name="csfa_gold">#9A6B16</color>
+    <color name="csfa_gold_light">#FBF0D6</color>
+    <color name="csfa_rose">#B32D3E</color>
+    <color name="csfa_rose_light">#FCE4E7</color>
+    <color name="csfa_slate_light">#E8EDF2</color>
+    <color name="csfa_card">#FFFFFF</color>
+    <color name="csfa_line">#E2DDD2</color>
+    <color name="csfa_separator">#CFC8B8</color>
+    <color name="csfa_separator_soft">#ECE7DC</color>
+</resources>
